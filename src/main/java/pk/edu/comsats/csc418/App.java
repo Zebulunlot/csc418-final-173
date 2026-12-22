@@ -1,4 +1,3 @@
------ BEGIN -----
 package pk.edu.comsats.csc418;
 
 import com.sun.net.httpserver.HttpExchange;
@@ -96,4 +95,3 @@ public class App {
         }
     }
 }
------ END -----
