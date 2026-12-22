@@ -1,4 +1,3 @@
------ BEGIN -----
 package pk.edu.comsats.csc418;
 
 public class Calculator {
@@ -22,4 +21,3 @@ public class Calculator {
         return a / b;
     }
 }
------ END -----
