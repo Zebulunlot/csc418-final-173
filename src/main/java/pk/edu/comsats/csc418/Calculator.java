@@ -22,7 +22,7 @@ public class Calculator {
     }
 
     public int score(int x){
-        return (4*x) + 4
+        return (4*x) + 4;
     }
     
 }
