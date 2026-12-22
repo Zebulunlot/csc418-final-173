@@ -1,4 +1,3 @@
------ BEGIN -----
 package pk.edu.comsats.csc418;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
@@ -35,4 +34,3 @@ class CalculatorTest {
         assertThrows(IllegalArgumentException.class, () -> calc.divide(1, 0));
     }
 }
------ END -----
